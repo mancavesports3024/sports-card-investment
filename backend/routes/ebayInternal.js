@@ -4,6 +4,7 @@
 //   GET /api/internal/ebay-money[?days=1..90]
 //   GET /api/internal/ebay-demand?q=<query>[&limit=1..50]   (application token, not the seller token)
 //   POST /api/internal/ebay-send-thanks {"orderId": "...", "test": true}   (one order; buyer-message write)
+//   POST /api/internal/ebay-send-shipped {"orderId": "...", "test": true}   (one order; buyer-message write)
 //   GET  /api/internal/ebay-stock?itemId=<id>[&q=<card number or name>]   (live Trading GetItem)
 //   GET  /api/internal/ebay-find-player?name=<player>                     (stored index only)
 //   GET  /api/internal/ebay-stock-refresh                                 (index status)
@@ -21,8 +22,10 @@ const { createStockStore } = require('../services/ebayStockStore');
 const { createDeliveryResolver } = require('../services/ebayDeliveryState');
 const { mountStockRoutes } = require('./ebayStockRoutes');
 const { mountBoardRoutes } = require('./ebayBoardRoutes');
-const { sendThanks, validOrderId, ThanksError } = require('../services/ebayBuyerThanks');
-const { createThanksStore, StoreUnavailableError } = require('../services/ebayThanksStore');
+const { sendThanks, validOrderId: validThanksOrderId, ThanksError } = require('../services/ebayBuyerThanks');
+const { createThanksStore, StoreUnavailableError: ThanksStoreUnavailableError } = require('../services/ebayThanksStore');
+const { sendShipped, validOrderId: validShippedOrderId, ShippedError } = require('../services/ebayBuyerShipped');
+const { createShippedStore, StoreUnavailableError: ShippedStoreUnavailableError } = require('../services/ebayShippedStore');
 const { buildPullList, boundedLookbackDays, MAX_LOOKBACK_DAYS } = require('../services/ebayPullList');
 const { buildMoneyView, boundedDays, MAX_DAYS } = require('../services/ebayMoney');
 const { createDemandService, boundedLimit, validQuery, MAX_LIMIT, MAX_QUERY_LENGTH } = require('../services/ebayDemand');
@@ -75,6 +78,7 @@ function createEbayInternalRouter({
   client = createEbaySellerClient({ env }),
   appClient = createEbaySellerClient({ env, grantType: 'client_credentials' }),
   thanksStore = createThanksStore({ env }),
+  shippedStore = createShippedStore({ env }),
   trading = createTradingClient({ sellerClient: client }),
   stockStore = createStockStore({ env }),
   delivery = null,
@@ -125,13 +129,30 @@ function createEbayInternalRouter({
       return res.status(400).json({ error: 'INVALID_BODY', message: 'Body must be {"orderId": "<order id>", "test": true}.' });
     }
     if (body.test !== true) return res.status(400).json({ error: 'TEST_MODE_REQUIRED', message: 'This endpoint is test-only; send "test": true.' });
-    const orderId = validOrderId(body.orderId);
+    const orderId = validThanksOrderId(body.orderId);
     if (!orderId) return res.status(400).json({ error: 'INVALID_ORDER_ID', message: 'orderId must be a single eBay order id.' });
     try {
       return res.status(201).json(await sendThanks({ client, store: thanksStore, orderId, log }));
     } catch (err) {
       if (err instanceof ThanksError) return res.status(err.httpStatus).json({ error: err.code, message: err.message, orderId });
-      if (err instanceof StoreUnavailableError) return res.status(503).json({ error: err.code, message: err.message });
+      if (err instanceof ThanksStoreUnavailableError) return res.status(503).json({ error: err.code, message: err.message });
+      return sendProviderError(res, err, log);
+    }
+  });
+
+  router.post('/ebay-send-shipped', express.json({ limit: '2kb' }), async (req, res) => {
+    const body = req.body;
+    if (!body || typeof body !== 'object' || Array.isArray(body) || Object.keys(body).some((k) => k !== 'orderId' && k !== 'test')) {
+      return res.status(400).json({ error: 'INVALID_BODY', message: 'Body must be {"orderId": "<order id>", "test": true}.' });
+    }
+    if (body.test !== true) return res.status(400).json({ error: 'TEST_MODE_REQUIRED', message: 'This endpoint is test-only; send "test": true.' });
+    const orderId = validShippedOrderId(body.orderId);
+    if (!orderId) return res.status(400).json({ error: 'INVALID_ORDER_ID', message: 'orderId must be a single eBay order id.' });
+    try {
+      return res.status(201).json(await sendShipped({ client, store: shippedStore, thanksStore, orderId, log }));
+    } catch (err) {
+      if (err instanceof ShippedError) return res.status(err.httpStatus).json({ error: err.code, message: err.message, orderId });
+      if (err instanceof ShippedStoreUnavailableError) return res.status(503).json({ error: err.code, message: err.message });
       return sendProviderError(res, err, log);
     }
   });

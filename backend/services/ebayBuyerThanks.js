@@ -3,6 +3,7 @@
 // the approved body and references the order's listing with the most unshipped units (approved Nov 10, 2026).
 // Multi-listing orders name every listing ("A and B") in the item placeholder.
 const { SCOPES, EbaySellerError } = require('./ebaySellerClient');
+const { buildGreeting } = require('./ebayGreeting');
 
 const ORDER_URL = 'https://api.ebay.com/sell/fulfillment/v1/order';
 const SEND_URL = 'https://api.ebay.com/commerce/message/v1/send_message';
@@ -51,7 +52,9 @@ function joinNames(names) {
 }
 
 const NUMBER_RANGE_RE = /(#?\d+)-(#?\d+)/g;
-const enDashRanges = (s) => s.replace(NUMBER_RANGE_RE, '$1\u2013$2');
+function enDashRanges(s) {
+  return s.replace(NUMBER_RANGE_RE, '$1\u2013$2');
+}
 
 // One name: "X". Several sharing a 2+ word lead: "cards from the 2021 Topps Baseball (#1–#165 and #166–#330)".
 function describeItems(names) {
@@ -74,12 +77,12 @@ function formatShipBy(isoInstant) {
   return SHIP_BY_FORMAT.format(new Date(ms));
 }
 
-function renderMessage({ buyerUsername, itemName, shipBy, plural = false }) {
+function renderMessage({ greeting, itemName, shipBy, plural = false }) {
   const text = plural
     ? TEMPLATE.replace('is being pulled', 'are being pulled').replace('It\u2019ll ship', 'They\u2019ll ship')
     : TEMPLATE;
   return text
-    .replace('[buyer username]', () => buyerUsername)
+    .replace('Hi [buyer username],', () => greeting)
     .replace('[item / set name]', () => itemName)
     .replace('[ship-by date]', () => shipBy);
 }
@@ -88,7 +91,7 @@ function validOrderId(value) {
   return typeof value === 'string' && ORDER_ID_RE.test(value) ? value : null;
 }
 
-// Pure: order -> { buyerUsername, legacyItemId, messageText } or ThanksError.
+// Pure: order -> { buyerUsername, greetingName, greetingSource, greeting, legacyItemId, messageText } or ThanksError.
 function buildThanks(order) {
   if (order.cancelStatus && ['CANCELED', 'CANCEL_REQUESTED', 'IN_PROGRESS'].includes(order.cancelStatus.cancelState)) {
     throw new ThanksError('ORDER_NOT_ELIGIBLE', 409, 'Order is cancelled or has a cancellation in progress.');
@@ -97,6 +100,8 @@ function buildThanks(order) {
   if (order.orderFulfillmentStatus === 'FULFILLED') throw new ThanksError('ORDER_NOT_ELIGIBLE', 409, 'Order is already fulfilled.');
   const buyerUsername = order.buyer && order.buyer.username;
   if (!buyerUsername) throw new ThanksError('MISSING_BUYER', 422, 'Order has no buyer username.');
+
+  const { greeting, source, name } = buildGreeting(order);
 
   const lines = (order.lineItems || []).filter((li) => li.lineItemFulfillmentStatus !== 'FULFILLED');
   const listings = new Map(); // legacyItemId -> { name, units }, in order of first appearance
@@ -117,9 +122,9 @@ function buildThanks(order) {
   if (!shipBys.length) throw new ThanksError('MISSING_SHIP_BY', 422, 'Order has no ship-by date.');
   const earliest = shipBys.sort((a, b) => Date.parse(a) - Date.parse(b))[0];
 
-  const messageText = renderMessage({ buyerUsername, itemName, shipBy: formatShipBy(earliest), plural: names.length > 1 });
+  const messageText = renderMessage({ greeting, itemName, shipBy: formatShipBy(earliest), plural: names.length > 1 });
   if (messageText.length > MAX_MESSAGE_LENGTH) throw new ThanksError('MESSAGE_TOO_LONG', 422, `Message exceeds ${MAX_MESSAGE_LENGTH} characters.`);
-  return { buyerUsername, legacyItemId, messageText };
+  return { buyerUsername, greetingName: name, greetingSource: source, greeting, legacyItemId, messageText };
 }
 
 // eBay answered with a 4xx: the message was not accepted. Anything else after the request left is ambiguous.
@@ -137,7 +142,7 @@ async function sendThanks({ client, store, orderId, log = () => {} }) {
     if (err && err.status === 404) throw new ThanksError('ORDER_NOT_FOUND', 404, 'Order not found for this seller.');
     throw err;
   }
-  const { buyerUsername, legacyItemId, messageText } = buildThanks(order || {});
+  const { buyerUsername, greetingName, greetingSource, greeting, legacyItemId, messageText } = buildThanks(order || {});
   await client.getAccessToken(SCOPES.message);
 
   if (!(await store.claim(orderId))) {
@@ -178,10 +183,12 @@ async function sendThanks({ client, store, orderId, log = () => {} }) {
   return {
     orderId,
     buyerUsername,
+    greetingName,
+    greetingSource,
     status: 'sent',
     ebay: { messageId, createdDate: response.createdDate || null, conversationId: null, referenceType: 'LISTING', referenceId: legacyItemId },
     ...(recorded ? {} : { warning: 'DUPLICATE_RECORD_NOT_UPDATED' })
   };
 }
 
-module.exports = { sendThanks, buildThanks, cleanTitle, formatShipBy, renderMessage, validOrderId, ThanksError, TEMPLATE, MAX_MESSAGE_LENGTH };
+module.exports = { sendThanks, buildThanks, cleanTitle, formatShipBy, renderMessage, validOrderId, ThanksError, TEMPLATE, MAX_MESSAGE_LENGTH, joinNames, enDashRanges, describeItems };
