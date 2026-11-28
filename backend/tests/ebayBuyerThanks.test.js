@@ -58,7 +58,7 @@ async function setup(opts = {}) {
 }
 
 const EXPECTED_TEXT = [
-  `Hi buyer_${ORDER_ID},`,
+  'Hi Private,',
   '',
   'Thank you for your purchase from ManCave Sports Cards! Your 2022 Topps Heritage #1\u2013400 You Pick is being pulled and packed with care. It\u2019ll ship by Tuesday, November 10, 2026.',
   '',
@@ -108,6 +108,8 @@ test('sends the approved text verbatim with placeholders filled, referencing the
     assert.deepStrictEqual(body, {
       orderId: ORDER_ID,
       buyerUsername: `buyer_${ORDER_ID}`,
+      greetingName: 'Private',
+      greetingSource: 'shipToName',
       status: 'sent',
       ebay: { messageId: 'MSG-1', createdDate: '2026-11-10T23:00:00.000Z', conversationId: null, referenceType: 'LISTING', referenceId: '3555' }
     });
