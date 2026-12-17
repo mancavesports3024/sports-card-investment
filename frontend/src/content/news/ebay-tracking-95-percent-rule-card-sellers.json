@@ -1,0 +1,130 @@
+{
+  "slug": "ebay-tracking-95-percent-rule-card-sellers",
+  "status": "published",
+  "title": "The 95% Tracking Rule: How Card Sellers Can Ship on Time and Still Miss Top Rated",
+  "excerpt": "eBay measures late shipments and on-time validated tracking separately. Here is how the 95% tracking rule catches low-end card sellers, and the daily routine that protects it.",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "author": "ManCave Sports Cards LLC",
+  "category": "eBay Selling",
+  "tags": [
+    "eBay Selling",
+    "Top Rated Seller",
+    "Shipping",
+    "Tracking",
+    "Raw Cards",
+    "Small Sellers"
+  ],
+  "readingTime": "6 min read",
+  "featured": false,
+  "metaTitle": "eBay 95% Tracking Rule for Card Sellers | Scorecard",
+  "metaDescription": "Top Rated needs tracking uploaded within handling time and carrier-validated on 95% of orders. See where low-end card shipments leak and how to protect the number.",
+  "sourceLinks": [
+    {
+      "label": "eBay: Seller standards policy",
+      "url": "https://www.ebay.com/help/policies/selling-policies/seller-standards-policy?id=4347"
+    },
+    {
+      "label": "eBay: Seller protections and Top Rated grace period",
+      "url": "https://www.ebay.com/help/selling/selling/seller-protections?id=4345"
+    },
+    {
+      "label": "eBay: Handling time and estimated delivery dates",
+      "url": "https://export.ebay.com/en/services-tools/shipping/how-set-your-delivery-options/handling-time-estimated-delivery-dates/"
+    }
+  ],
+  "cta": {
+    "label": "Check Recent Card Sales",
+    "url": "/search"
+  },
+  "body": [
+    {
+      "type": "paragraph",
+      "lead": true,
+      "content": "You can pack a $3 baseball single the morning it sells, drop it in the mail the same day, and have a happy buyer a few days later — and that order can still count against you. On eBay, shipping on time and proving you shipped on time are measured on two different scoreboards, and the second one is where low-end card sellers quietly lose Top Rated status."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Two different scoreboards"
+    },
+    {
+      "type": "paragraph",
+      "content": "The first scoreboard is your late shipment rate. With tracking, eBay counts an order as late only when both things happen: the delivery scan lands after the latest estimated delivery date, and there was no carrier scan within your stated handling time. If the carrier scanned it inside your handling window, a slow trip across the country does not make it a late shipment. A high late shipment rate on its own will not drop you to Below Standard, but Top Rated allows no more than 5 late shipments, or 3% of transactions."
+    },
+    {
+      "type": "paragraph",
+      "content": "The second scoreboard is stricter and easier to miss: at least 95% of your transactions must have tracking uploaded within your handling time and validated by the carrier. That is a Top Rated requirement on eBay.com, alongside a defect rate of 0.5% or less, no more than 2 cases closed without seller resolution (or 0.3%), an account at least 90 days old, and at least 100 transactions and $1,000 in sales with US buyers over the past 12 months. Notice what the 95% rule does not ask: whether the buyer got the card quickly, or at all. It asks whether a tracking number was on the order in time and the carrier confirmed the shipment entered its system."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Do the math before the 20th"
+    },
+    {
+      "type": "paragraph",
+      "content": "eBay evaluates seller performance on the 20th of each month. If you had more than 400 transactions in the past 3 months, that is your evaluation window; if you had fewer, eBay looks back 12 months. Either way, the 95% bar leaves very little room. On 400 transactions, 20 orders without on-time validated tracking puts you exactly at 95% — the 21st miss drops you below it. On 100 transactions, just 6 misses puts you at 94%. A handful of stamp-only envelopes, labels bought somewhere else and never uploaded, or drop-box packages that did not get an acceptance scan in time can be the whole margin."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Where low-end card orders leak"
+    },
+    {
+      "type": "unorderedList",
+      "items": [
+        "No tracking at all. A plain envelope with a stamp may arrive fine, but it can never be uploaded or validated, so it counts in the 5% you are allowed to miss — if you have any room left.",
+        "Tracking that exists but never reaches eBay. A label bought outside eBay only helps if the number is added to the order inside your handling window.",
+        "A label created in time but scanned late. Printing a label is not a carrier scan. If the package sits in a collection box past your handling deadline before its first scan, validation may land outside the window even though you \"shipped\" it.",
+        "Combined orders. When one package covers two orders from the same buyer, make sure the tracking is attached to every order it covers, not just the first one you clicked.",
+        "Weekend handling promises. Handling time is measured in business days, but if you have told eBay you ship on Saturdays or Sundays, those days count against your clock."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Handling time is a promise, not a goal"
+    },
+    {
+      "type": "paragraph",
+      "content": "Handling time is the number of business days between payment and the carrier's scan — not the day you print the label, and not the day you intend to mail it. With 1-business-day handling, an order paid Monday needs its acceptance scan by Tuesday at 11:59 p.m. in your local time zone; an order paid Friday, Saturday, or Sunday needs tracking added by Monday at 11:59 p.m. eBay recommends a dispatch time of no more than 2 days, and shorter only if you can reliably meet it."
+    },
+    {
+      "type": "paragraph",
+      "content": "That last part matters because Top Rated Plus — the seal in search plus a 10% discount on final value fees — requires same-day or 1-business-day handling and 30-day or longer free returns. The discount is real money on a store full of low-end singles. But promising 1-day handling you only meet most of the time trades a fee discount for a tracking number that can cost you Top Rated itself. A handling time you hit every day beats a faster one you hit four days out of five."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "A daily routine that protects the number"
+    },
+    {
+      "type": "orderedList",
+      "items": [
+        "Pull orders by ship-by date, not by when they sold, and work the earliest deadline first.",
+        "Buy labels through eBay where you can, so tracking lands on the order automatically; if you buy elsewhere, upload the number the same session.",
+        "Hand packages over in a way that produces a scan inside the window when a deadline is close, instead of relying on a collection box pickup you cannot see.",
+        "After combining orders, reopen each order and confirm the same tracking number shows on all of them.",
+        "Once a week, check the Performance tab in Seller Hub and look at the projected level, not just the current one. The dashboard shows where you would land if eBay evaluated you today, which is your early warning before the 20th."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "If the number is already slipping"
+    },
+    {
+      "type": "paragraph",
+      "content": "There is a limited safety net. A seller who has been Top Rated for at least the last 3 consecutive months and falls below only on the sales or tracking requirements may keep Top Rated status for two evaluation cycles while getting back to the minimums — for tracking, that grace applies when you are below 95% but not below 90%. It is a bridge, not a strategy: if the routine that caused the misses does not change, the status goes away when the grace period ends. Past orders cannot be fixed after the fact, so the only lever is making sure every new order uploads and validates inside its window until the misses age out of your evaluation period."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The bottom line"
+    },
+    {
+      "type": "paragraph",
+      "content": "For a low-end card seller, Top Rated is rarely lost on one bad shipment. It is lost a few unvalidated envelopes at a time, on orders the buyers were perfectly happy with. Treat tracking upload and the carrier scan as part of packing the card, set a handling time you can hit on your worst day rather than your best, and check the projected number weekly. The cards were already shipping on time — this just makes sure eBay can see it."
+    }
+  ]
+}
