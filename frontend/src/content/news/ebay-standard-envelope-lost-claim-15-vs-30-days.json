@@ -1,0 +1,146 @@
+{
+  "author": "ManCave Sports Cards LLC",
+  "body": [
+    {
+      "content": "A buyer messages you about a $4 base card that never showed up. The tracking stopped moving, or never showed a delivery scan at all. You shipped it in an eBay Standard Envelope, so there is shipping protection — but when are you actually allowed to file the claim? If you check eBay's own pages, you will find two different answers.",
+      "lead": true,
+      "type": "paragraph"
+    },
+    {
+      "level": 2,
+      "text": "Two eBay pages, two waiting periods",
+      "type": "heading"
+    },
+    {
+      "content": "eBay's Standard Envelope help page, checked December 24, 2026, says: \"If you believe your envelope was lost in shipping, you'll need to wait 30 days to file a claim.\" The eBay Standard Envelope Terms and Conditions say something different: claims for lost shipments \"may not be submitted earlier than 15 days after the shipping label is created.\" The terms page carries a \"Last updated: May 16, 2023\" date, which may explain the gap, but neither page acknowledges the other number.",
+      "type": "paragraph"
+    },
+    {
+      "content": "Both pages agree on the deadline that matters most: a claim must be filed no later than 90 days from the date the shipping label was created. Note the starting point. It is the label date — not the sale date, not the day the buyer complained, and not the day you refunded. A label printed on December 1 hits day 15 on December 16, day 30 on December 31, and its 90-day deadline on March 1. If you only write down one date, write down the label date.",
+      "type": "paragraph"
+    },
+    {
+      "level": 2,
+      "text": "What the protection actually covers",
+      "type": "heading"
+    },
+    {
+      "content": "Every eBay Standard Envelope shipment includes a shipping protection plan for loss or damage in transit: up to $20 on a single-item order and up to $50 on combined orders. That lines up with the service itself, since every eligible item must sell for $20 or less, not including tax. The terms add two limits worth knowing before you count on the money:",
+      "type": "paragraph"
+    },
+    {
+      "items": [
+        "The claim cannot be more than the item's sold price. On a combined shipment, the cap is $20 per item and $50 total per shipment.",
+        "You can reduce the claim amount if the shipment was only partially lost or damaged — for example, one card missing from a multi-card envelope.",
+        "The plan is administered by Parcel Insurance Plan (PIP), an independent company, and the terms state plainly that it is not an insurance policy, warranty, or guarantee.",
+        "Loss or damage is excluded when a package is addressed, wrapped, or packed insufficiently or contrary to carrier packaging requirements. A rigid, over-thick, or plastic envelope can cost you the claim as well as the card."
+      ],
+      "type": "unorderedList"
+    },
+    {
+      "content": "An approved claim is paid to your PayPal account. The terms say payment comes within seven business days of PIP receiving all required claim documentation and any requested damaged goods — and damaged property must be returned to PIP on request, so do not tell a buyer to throw a damaged card away until the claim is settled.",
+      "type": "paragraph"
+    },
+    {
+      "level": 2,
+      "text": "Refund the buyer first; the claim is your problem, not theirs",
+      "type": "heading"
+    },
+    {
+      "content": "The claim timeline does not pause your obligations to the buyer. eBay's help page tells sellers whose buyer claims non-delivery to work with the buyer to resolve the issue and then raise a claim to cover their own losses, and its FAQ says the same for an \"Item Not Received\" request: work with the buyer to issue a refund, then consider a claim to recover the funds. In practical terms, the buyer should never be told to wait 15 or 30 days because a protection claim is pending. Refund through the normal eBay process, then chase your own reimbursement on the claim clock.",
+      "type": "paragraph"
+    },
+    {
+      "content": "Also keep expectations straight about tracking. eBay says Standard Envelope does not require an acceptance scan, and its FAQ acknowledges that a parcel may not show delivery events all the way to the buyer. A missing delivery scan is not proof the card never arrived, and a stalled tracking page is not, by itself, a claim. The buyer's complaint or dispute is part of the paperwork, which is one more reason to handle the conversation inside eBay messages.",
+      "type": "paragraph"
+    },
+    {
+      "level": 2,
+      "text": "Gather the paperwork the day the buyer complains",
+      "type": "heading"
+    },
+    {
+      "content": "eBay lists exactly what the claim form asks for. Collecting it while the order is fresh takes a few minutes; reconstructing it on day 89 is how small claims get abandoned:",
+      "type": "paragraph"
+    },
+    {
+      "items": [
+        "Whether the item was damaged or the shipment was lost, plus the claim information and your PayPal email address.",
+        "Your first and last name and the buyer's first and last name.",
+        "The shipment tracking number and the eBay item number.",
+        "A screenshot of the eBay Order Details.",
+        "A screenshot of the buyer's complaint message or the dispute details about the lost or damaged item."
+      ],
+      "type": "orderedList"
+    },
+    {
+      "content": "For a damaged card, ask the buyer for clear photos of the card and the envelope before you refund, and keep the original listing photos. The form's listed items do not mention photos, but PIP can require information reasonably needed to evaluate a claim, and a photo of a creased envelope is easier to get on day one than day thirty.",
+      "type": "paragraph"
+    },
+    {
+      "level": 2,
+      "text": "A simple routine that survives the 15-vs.-30 confusion",
+      "type": "heading"
+    },
+    {
+      "content": "Because eBay's pages disagree, the safe routine treats day 30 as the normal filing date and day 90 as a hard wall you never approach. This is practical inference from the two published rules, not an eBay instruction:",
+      "type": "paragraph"
+    },
+    {
+      "items": [
+        "When a buyer reports a lost envelope, refund through eBay as required and save the screenshots and numbers above in one folder named with the item number.",
+        "Calendar three dates from the label-creation date: day 15, day 30, and a personal deadline around day 75 — two weeks of buffer before the real 90-day cutoff.",
+        "If the amount matters enough to file early, contact PIP first and ask whether the 15-day term applies to your shipment; keep the answer with the claim folder. PIP lists 1-800-325-7390 and claims@pipinsure.com for claim questions.",
+        "Otherwise, file once, on or after day 30, through the claim link on eBay's Standard Envelope help page — and file only once, so you are not untangling duplicate claims later.",
+        "If the envelope turns up after you refunded, message the buyer through eBay and follow eBay's guidance for that order rather than quietly keeping both the card money and a claim payment."
+      ],
+      "type": "orderedList"
+    },
+    {
+      "content": "The same discipline helps before anything goes wrong. Standard Envelope is built for raw cards — no more than 24 per envelope, no more than 2 in top loaders, and no graded cards — in a flexible paper envelope under a quarter-inch thick. Packing inside those rules protects the card, keeps the envelope moving through USPS equipment, and keeps you eligible for the protection plan if the worst happens.",
+      "type": "paragraph"
+    },
+    {
+      "level": 2,
+      "text": "The bottom line",
+      "type": "heading"
+    },
+    {
+      "content": "A lost $4 card should cost you a refund and a few minutes, not $4 plus an afternoon of confusion. eBay's help page says wait 30 days, its terms say 15, and both say file within 90 days of the label date for no more than the sold price, up to $20 on a single order or $50 combined. Refund the buyer promptly, save the screenshots the same day, calendar from the label date, and file once with PIP. That routine works no matter which of eBay's two waiting periods turns out to govern your claim.",
+      "type": "paragraph"
+    }
+  ],
+  "category": "eBay Selling",
+  "cta": {
+    "label": "Check Recent Card Sales",
+    "url": "/search"
+  },
+  "excerpt": "eBay's Help page tells card sellers to wait 30 days before filing a lost-envelope claim, while its own Standard Envelope terms say 15. Here is how to refund the buyer, protect the 90-day deadline, and file once with the right paperwork.",
+  "featured": false,
+  "metaDescription": "eBay Help says wait 30 days to claim a lost Standard Envelope; its terms say 15. Learn the $20/$50 caps, the 90-day deadline, and the screenshots PIP asks for.",
+  "metaTitle": "Lost eBay Standard Envelope Claim: 15 vs. 30 Days | Scorecard",
+  "publishedAt": "2026-12-24",
+  "readingTime": "6 min read",
+  "slug": "ebay-standard-envelope-lost-claim-15-vs-30-days",
+  "sourceLinks": [
+    {
+      "label": "eBay: eBay standard envelope help page",
+      "url": "https://www.ebay.com/help/selling/shipping-items/setting-shipping-options/ebay-standard-envelope?id=5308"
+    },
+    {
+      "label": "eBay: eBay standard envelope Terms and Conditions",
+      "url": "https://pages.ebay.com/sell/standarddelivery/termsofservice.html"
+    }
+  ],
+  "status": "published",
+  "tags": [
+    "eBay Selling",
+    "eBay Standard Envelope",
+    "Shipping",
+    "Raw Cards",
+    "Set Builders",
+    "Small Sellers"
+  ],
+  "title": "Lost eBay Standard Envelope? The 15-Day vs. 30-Day Claim Rule Card Sellers Need to Know",
+  "updatedAt": "2026-12-24"
+}
