@@ -1,0 +1,180 @@
+{
+  "slug": "ebay-best-offer-low-end-raw-sports-cards",
+  "status": "published",
+  "title": "eBay Best Offer for Low-End Raw Sports Cards: A Practical Guide for Buyers and Small Sellers",
+  "excerpt": "How eBay Best Offer really works on cheap raw cards — delivered-cost ceilings for buyers, cost-based floors and auto-accept settings for sellers, and when to skip the negotiation entirely.",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "author": "ManCave Sports Cards LLC",
+  "category": "eBay Selling",
+  "tags": [
+    "eBay Best Offer",
+    "Raw Cards",
+    "Budget Collecting",
+    "Set Building",
+    "eBay Selling"
+  ],
+  "readingTime": "6 min read",
+  "featured": false,
+  "metaTitle": "eBay Best Offer for Low-End Raw Sports Cards | Scorecard",
+  "metaDescription": "Use eBay Best Offer on low-end raw sports cards without wasting time or margin: buyer ceilings, seller floors, auto-accept settings, and the 24- and 96-hour clocks.",
+  "sourceLinks": [
+    {
+      "label": "eBay: Making a Best Offer (buyer guide)",
+      "url": "https://www.ebay.com/help/buying/buy-now/making-best-offer?id=4019"
+    },
+    {
+      "label": "eBay: Adding Best Offer to your listing (seller guide)",
+      "url": "https://www.ebay.com/help/selling/listings/selling-buy-now/adding-best-offer-listing?id=4144"
+    }
+  ],
+  "cta": {
+    "label": "Check Recent Card Sales",
+    "url": "/search"
+  },
+  "body": [
+    {
+      "type": "paragraph",
+      "lead": true,
+      "content": "On a low-end raw card, a dollar is not a rounding error. It can be the whole margin for the seller and a big share of the delivered cost for the buyer. eBay's Best Offer feature can bridge that gap, but only when both sides treat it as a quick price check instead of a long negotiation over pocket change."
+    },
+    {
+      "type": "paragraph",
+      "lead": false,
+      "content": "The rules are simple enough. The hard part is deciding, before you click anything, what number actually works once shipping, fees, and your time are counted. That decision looks different depending on which side of the listing you are on, so here is the practical version for buyers and small sellers."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How Best Offer Actually Works"
+    },
+    {
+      "type": "paragraph",
+      "lead": false,
+      "content": [
+        {
+          "text": "A buyer can make an offer on any listing with a Make Offer button. eBay's "
+        },
+        {
+          "text": "buyer guide",
+          "href": "https://www.ebay.com/help/buying/buy-now/making-best-offer?id=4019"
+        },
+        {
+          "text": " says the seller then has 24 hours to accept, decline, or counter; if the seller does not respond, or the listing ends first, the offer expires. If the seller counters, the buyer has 96 hours (four days) to accept, decline, or keep negotiating."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "lead": false,
+      "content": "Two details matter more than most collectors realize. First, an offer applies only to the item price. Shipping and every other term in the listing stay exactly as they were, so a cheap offer on a card with expensive shipping is not cheap at all. Second, buyers get a limited number of offers on each item — up to three on most items — and expired, declined, and retracted offers all count toward that limit. Burning your first offer on a joke number can leave you with no room to make a serious one."
+    },
+    {
+      "type": "paragraph",
+      "lead": false,
+      "content": "Acceptance is not the finish line, either. Even after a seller accepts, the item can remain available to other buyers until payment is complete. When autopay is enabled and available, eBay attempts to collect payment automatically on acceptance; accepting a seller's counteroffer always requires completing checkout. If you actually want the card, pay promptly instead of assuming it is reserved for you."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "For Buyers: Offer on Delivered Cost, Not the Sticker"
+    },
+    {
+      "type": "paragraph",
+      "lead": false,
+      "content": "Start from the total you are willing to pay to get the card in hand, then work backward. Suppose, as a simple example, a raw card you need for a set is listed at $6.00 with $1.50 shipping. The delivered cost is $7.50. If your honest ceiling is $6.00 delivered, the offer that matches your ceiling is $4.50, because the $1.50 shipping does not move. Framing it that way keeps you from celebrating a $1 discount that still leaves you over budget."
+    },
+    {
+      "type": "paragraph",
+      "lead": false,
+      "content": "Before sending that number, do three quick checks:"
+    },
+    {
+      "type": "unorderedList",
+      "items": [
+        "Compare recent completed sales for the same card in similar condition, not asking prices. If copies regularly sell delivered for less than your ceiling, wait for the next one instead of negotiating against yourself.",
+        "Check whether the same seller has other cards you need. One combined shipment can save more than any single-card discount, and a message asking about combined shipping may be worth more than a lower offer.",
+        "Look at how long the listing has been up. eBay itself notes that a seller with a long-running listing may be more flexible, while a fresh listing at a fair price rarely needs an offer at all."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "lead": false,
+      "content": "Then make one fair offer and mean it. eBay suggests being reasonable and adding a friendly message, and that advice holds up well at the low end: a short note like \"Working on this set — would $4.50 work? Happy to pay right away\" tells the seller you are a real buyer, not a time-waster. If the seller counters inside your ceiling, accept and pay. If the counter is above it, decline politely or make one final offer at your ceiling. Dragging a $6 card through three rounds of fifty-cent moves costs you days and can lose the card to someone else."
+    },
+    {
+      "type": "callout",
+      "title": "The buyer's rule",
+      "content": "Decide your delivered ceiling first, subtract the shipping that will not change, and offer that number once. If the counter fits, pay immediately; if it does not, walk away and let the next copy come to you."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "For Sellers: Set Your Floor Before You Turn It On"
+    },
+    {
+      "type": "paragraph",
+      "lead": false,
+      "content": [
+        {
+          "text": "Sellers switch offers on in the Pricing section of the listing form. eBay's "
+        },
+        {
+          "text": "seller guide",
+          "href": "https://www.ebay.com/help/selling/listings/selling-buy-now/adding-best-offer-listing?id=4144"
+        },
+        {
+          "text": " explains the two optional guardrails: a minimum offer amount, below which offers are declined automatically, and an auto-accept amount, at or above which offers are accepted automatically. Buyers never see either limit, and the auto-accept amount must sit below your Buy It Now price. Offers between the two limits come to you, and you have 24 hours to accept, counter, decline, or let the offer expire."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "lead": false,
+      "content": "Those two numbers should come from your costs, not from a percentage you copied from someone else. Work out the lowest item price that still makes the order worth packing after the card's cost, packaging, postage you absorb, and eBay's fees on the final total. That is your floor. Set the minimum offer at or slightly below it, so you never spend attention on offers you would never take. Set auto-accept at the price where you would happily say yes without thinking — usually a small step below your asking price on a card that has been sitting."
+    },
+    {
+      "type": "paragraph",
+      "lead": false,
+      "content": "A worked example, with made-up numbers: you list a raw card at $6.00 plus $1.50 shipping. Say your all-in costs mean anything under a $4.25 item price loses money or wastes the envelope. A minimum offer of $4.25 auto-declines the $2.00 fishing trips. An auto-accept of $5.25 closes fair offers instantly, even while you are asleep. Everything between $4.25 and $5.25 reaches you, and most of those deserve a fast yes or one counter at your real number."
+    },
+    {
+      "type": "paragraph",
+      "lead": false,
+      "content": "Three cautions from eBay's own rules:"
+    },
+    {
+      "type": "unorderedList",
+      "items": [
+        "Automatic responses switch off in some situations — for example, when the item is in a Discounts Manager sale event, or when the buyer added extra terms you need to review. Do not assume the guardrails are always standing watch.",
+        "A counteroffer stays open for 96 hours, and if you counter several buyers, whoever accepts first gets the card. Counter at a number you are genuinely happy to sell at, because you may be living with it for four days.",
+        "If a buyer found you through a Promoted Listings general ad and clicked within the last 30 days, accepting their Best Offer can still trigger the ad fee on the final total. Build that possibility into your floor on promoted listings."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "When Best Offer Is the Wrong Tool"
+    },
+    {
+      "type": "paragraph",
+      "lead": false,
+      "content": "Not every low-end listing needs offers enabled. If a card is already priced at the going rate and moving, offers mostly invite delays. If your margin only works at full price, turning offers on and declining everything trains buyers to ignore the button. And if what you really want is bigger baskets — the set builder adding five cards instead of one — a bundle discount or combined-shipping offer usually does that job better than negotiating card by card."
+    },
+    {
+      "type": "paragraph",
+      "lead": false,
+      "content": "Buyers have a version of the same trap. If the delivered price is already fair and the card is the last one you need, an offer that saves seventy-five cents but risks losing the card is bad math. Save your offers for listings where the price is genuinely above recent sales, the listing has been sitting, or you are buying enough from one seller that a combined deal makes sense."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The Bottom Line"
+    },
+    {
+      "type": "paragraph",
+      "lead": false,
+      "content": "Best Offer works best at the low end when it is boring: buyers offer once, from a delivered-cost ceiling, and pay fast; sellers set a floor from real costs, auto-accept the fair numbers, and counter once at a price they mean. The feature's clocks — 24 hours for the seller, 96 hours for a counteroffer, three offers per buyer on most items — reward people who decided their number in advance. Do that homework and a $6 card stays a $6 decision, instead of turning into a four-day project."
+    }
+  ]
+}
